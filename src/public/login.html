@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login | Peer Support Portal</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="navbar">
+    <div class="navbar__brand">Peer Support Portal</div>
+    <nav class="navbar__links">
+      <a class="navbar__link" href="index.html">Home</a>
+      <a class="navbar__link navbar__link--cta" href="register.html">Register</a>
+      <a class="navbar__link navbar__link--cta" href="login.html">Login</a>
+    </nav>
+  </header>
+
+  <main class="form-page">
+    <section class="form-card">
+      <h1>Welcome back</h1>
+      <p class="form-card__subtitle">Log in to continue supporting and connecting with your peers.</p>
+
+      <form class="form">
+        <label class="form__label" for="email">Email</label>
+        <input class="form__input" type="email" id="email" name="email" placeholder="you@example.com" required>
+
+        <label class="form__label" for="password">Password</label>
+        <input class="form__input" type="password" id="password" name="password" placeholder="••••••••" required>
+
+        <button class="button" type="submit">Login with Email</button>
+      </form>
+
+      <div class="divider"><span>or</span></div>
+
+      <button class="button button--google" type="button">
+        <img src="https://www.gstatic.com/firebasejs/ui/2.0.0/images/auth/google.svg" alt="Google logo">
+        Continue with Google
+      </button>
+
+      <p class="form-card__switch">Don't have an account? <a href="register.html">Register now</a>.</p>
+    </section>
+  </main>
+</body>
+</html>
